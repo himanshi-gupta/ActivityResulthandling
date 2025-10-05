@@ -4,17 +4,6 @@
 
 ---
 
-## 📂 Table of Contents
-
-- [Overview](#overview)  
-- [Features](#features)  
-- [Architecture / Flow](#architecture--flow)  
-- [Setup](#setup)  
-- [Usage](#usage)  
-- [Custom Result Codes](#custom-result-codes) 
-
----
-
 ## 🔍 Overview
 
 This sample app shows how to:
