@@ -11,9 +11,7 @@
 - [Architecture / Flow](#architecture--flow)  
 - [Setup](#setup)  
 - [Usage](#usage)  
-- [Custom Result Codes](#custom-result-codes)  
-- [Screenshots / Demo](#screenshots--demo)  
-- [License](#license)  
+- [Custom Result Codes](#custom-result-codes) 
 
 ---
 
