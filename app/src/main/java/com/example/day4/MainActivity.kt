@@ -97,4 +97,10 @@ class MainActivity : AppCompatActivity() {
         }
 
     }
+
+    override fun onResume() {
+        super.onResume()
+        LeakManager.leakedActivity?.finish()
+        Log.d("MemoryLeak", "Leaked Activity: ${LeakManager.leakedActivity}")
+    }
 }
